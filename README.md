@@ -1,5 +1,5 @@
 # Live demo
-## On Azure: https://calm-field-081a6601e.5.azurestaticapps.net/
+## On Azure:https://calm-field-081a6601e.5.azurestaticapps.net/
 
 # Kanban Board Local setup
 ## Purpose
