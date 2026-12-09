@@ -3,11 +3,11 @@ name: Azure Static Web Apps CI/CD
 on:
   push:
     branches:
-      - frontend_deploy_to_Azure
+      - master
   pull_request:
     types: [opened, synchronize, reopened, closed]
     branches:
-      - frontend_deploy_to_Azure
+      - master
 
 jobs:
   build_and_deploy_job:
